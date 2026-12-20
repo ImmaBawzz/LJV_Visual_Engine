@@ -149,7 +149,7 @@ class AutonomousAgent:
                 result['executed'] = False
                 result['result'] = f"Action '{action}' permissioned but not executed (dry run)"
                 print(f"✅ Action permissioned: {action}")
-                print(f"   Signature: {result['signature_base64][:32]}...")
+                print(f"   Signature: {result['signature_base64'][:32]}...")
             else:
                 # Execute the actual action
                 result['executed'] = True
