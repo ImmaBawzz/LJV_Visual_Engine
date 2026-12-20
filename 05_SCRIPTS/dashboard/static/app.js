@@ -380,8 +380,6 @@ function _redirectToLogin() {
   localStorage.removeItem("ljv_session");
   window.location.href = "/login.html";
 }
-  }
-}
 
 async function tick() {
   try {
